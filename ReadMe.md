@@ -27,7 +27,6 @@ MC-b173-Assets-Cpp/
 ├── include/
 │   └── assets.h
 ├── Screenshots/
-│   └── fx_preview.png
 ├── src/
 │   ├── api_archive_img.cpp
 │   ├── api_audio.cpp
@@ -61,3 +60,13 @@ MC-b173-Assets-Cpp/
 ├── CMakeLists.txt
 ├── LICENSE
 └── README.md
+```
+
+## 3. Build & Run Tests
+```text
+Bash
+cmake -S . -B build -DCMAKE_BUILD_TYPE=Release
+cmake --build build
+ctest --test-dir build --output-on-failure
+```
+NOTE: This project is an independent "clean-room" reconstruction and does not include any copyrighted assets belonging to Mojang Studios or Microsoft
