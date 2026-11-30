@@ -20,7 +20,17 @@ This Module is an isolated and closed module, and had **zero third-party librari
 ### What is Excluded
 * **ANYTHING RELATED TO PLATFORM/GAME/PHYSICS/.. AND DOESN'T HELP IN ASSETS-ONLY FEATURES**
 
-## 2. Module Structure
+## 2. Screenshots
+
+![Real Archive & Audio Verification](Screenshots/pic1.png)
+
+![Core & Audio Unit Tests](Screenshots/pic2.png)
+
+![Procedural Animated Textures Preview](Screenshots/pic3.png)
+
+> **NOTE:** This project is an independent "clean-room" reconstruction and does not include any copyrighted assets belonging to Mojang Studios or Microsoft
+
+## 3. Module Structure
 
 ```text
 MC-b173-Assets-Cpp/
@@ -62,7 +72,7 @@ MC-b173-Assets-Cpp/
 └── README.md
 ```
 
-## 3. Build & Run Tests
+## 4. Build & Run Tests
 ```text
 Bash
 cmake -S . -B build -DCMAKE_BUILD_TYPE=Release
