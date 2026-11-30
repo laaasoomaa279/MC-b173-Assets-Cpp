@@ -26,23 +26,38 @@ This Module is an isolated and closed module, and had **zero third-party librari
 MC-b173-Assets-Cpp/
 ├── include/
 │   └── assets.h
+├── Screenshots/
+│   └── fx_preview.png
 ├── src/
-│   ├── internal.hpp
-│   ├── inflate.cpp
-│   ├── zip.cpp
-│   ├── png.cpp
-│   ├── ogg.cpp
+│   ├── api_archive_img.cpp
+│   ├── api_audio.cpp
+│   ├── api_text_fx.cpp
+│   ├── common.cpp
 │   ├── font.cpp
-│   ├── api.cpp
+│   ├── fx_items.cpp
+│   ├── fx_liquids.cpp
+│   ├── inflate.cpp
+│   ├── internal.hpp
+│   ├── lang.cpp
+│   ├── ogg.cpp
+│   ├── png.cpp
+│   ├── sound_bank.cpp
+│   ├── zip.cpp
 │   └── ogg/
+│       ├── ogg_demux.cpp
 │       ├── ogg_internal.hpp
-│       ├── ogg_demux.cpp       
-│       ├── vorbis_setup.cpp Huffman
-│       ├── vorbis_dsp.cpp    
-│       └── vorbis_decode.cpp
+│       ├── vorbis_codebook.cpp
+│       ├── vorbis_decode.cpp
+│       ├── vorbis_dsp.cpp
+│       ├── vorbis_floor_res.cpp
+│       └── vorbis_setup.cpp
 ├── tests/
+│   ├── test_audio.cpp
 │   ├── test_c_abi.c
-│   └── test_assets.cpp
+│   ├── test_core.cpp
+│   ├── test_inspect.cpp
+│   └── test_vorbis_fixture.hpp
+├── .gitignore
 ├── CMakeLists.txt
 ├── LICENSE
 └── README.md

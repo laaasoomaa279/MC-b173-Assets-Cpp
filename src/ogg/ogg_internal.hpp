@@ -148,10 +148,10 @@ struct VorbisFloor1 {
     uint8_t                  multiplier = 1;
     uint8_t                  range_bits = 0;
     uint32_t                 values     = 2;
-    std::array<uint16_t, 65> x_list{};
-    std::array<uint8_t,  65> sorted_order{};
-    std::array<uint8_t,  65> low_neighbor{};
-    std::array<uint8_t,  65> high_neighbor{};
+    std::array<uint16_t, 66> x_list{};
+    std::array<uint8_t,  66> sorted_order{};
+    std::array<uint8_t,  66> low_neighbor{};
+    std::array<uint8_t,  66> high_neighbor{};
 };
 
 struct VorbisFloor {
@@ -224,6 +224,7 @@ struct VorbisDecoder {
     std::vector<float>   mdct_scratch;
 
     uint64_t total_frames       = 0;
+    uint64_t decoded_frames     = 0;
     size_t   first_audio_cursor = 0;
     bool     initialized        = false;
     bool     eof                = false;

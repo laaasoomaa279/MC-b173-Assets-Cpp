@@ -1,8 +1,14 @@
 ﻿build/
 out/
+test_output/
+real_music_test/
 .vs/
 .vscode/
 *.exe
 *.obj
 *.pdb
 *.ilk
+*.a
+*.wav
+*.bmp
+*.ppm
