@@ -79,4 +79,3 @@ cmake -S . -B build -DCMAKE_BUILD_TYPE=Release
 cmake --build build
 ctest --test-dir build --output-on-failure
 ```
-NOTE: This project is an independent "clean-room" reconstruction and does not include any copyrighted assets belonging to Mojang Studios or Microsoft
